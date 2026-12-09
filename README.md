@@ -4,9 +4,10 @@
 
 **Full-Stack Software Engineer** • Building scalable web applications & AI-assisted workflows
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-username)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hazem-ahmed-hox/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://hazem-ta.github.io/portfolio/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/hazem_hox/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hazem.hox@gmail.com)
 
 </div>
 
@@ -14,10 +15,11 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently working as a **Software Engineer** building reliable web experiences
+- 🎓 Currently a **9-Month Open Source Track Trainee** at the **Information Technology Institute (ITI)**
+- 🔭 **Full-Stack Software Engineer** building reliable, scalable web applications
 - 🛠️ Focused on **Full-Stack TypeScript**, **React**, **Next.js**, and **Node.js** ecosystems
 - 🤖 Exploring **AI-assisted software engineering**, agentic workflows, and developer tooling
-- 🌱 Always sharpening my craft in **System Design**, **Clean Architecture**, and **Data Structures**
+- 🌱 Sharpening my craft in **System Design**, **Clean Architecture**, and **Data Structures & Algorithms**
 - 💬 Ask me about **MERN stack**, **REST APIs**, **JWT Auth**, or **AI coding workflows**
 
 ---
@@ -28,6 +30,8 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Frontend**
@@ -55,18 +59,5 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[URL Shortener](https://github.com/hazem-ta)** | Full-stack URL shortening service with custom aliases, click analytics, and JWT authentication. | `Node.js` `Express` `JWT` `MongoDB` |
-| **[Project Two](https://github.com/hazem-ta)** | Add a brief 1-line summary of what problem this solves and a key technical highlight. | `Next.js` `TypeScript` `Tailwind` |
-
----
-
-### 📊 GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hazem-ta&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hazem-ta&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=hazem-ta&theme=tokyonight&hide_border=true" />
-</div>
+| **[URL Shortener](https://github.com/hazem-ta/url-shortener)** | Full-stack URL shortener with JWT authentication, click tracking, and a React dashboard. | `React` `Node.js` `Express` `JWT` `MongoDB` |
+| **[Shelf Sync](https://github.com/hazem-ta/shelf-sync)** | Inventory and shelf synchronization web application built for real-time tracking and management. | `JavaScript` `Node.js` `Express` `REST API` |
