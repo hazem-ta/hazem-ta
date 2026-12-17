@@ -59,5 +59,5 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[URL Shortener](https://github.com/hazem-ta/url-shortener)** | Full-stack URL shortener with JWT authentication, click tracking, and a React dashboard. | `React` `Node.js` `Express` `JWT` `MongoDB` |
 | **[Shelf Sync](https://github.com/hazem-ta/shelf-sync)** | Inventory and shelf synchronization web application built for real-time tracking and management. | `JavaScript` `Node.js` `Express` `REST API` |
+| **[Nano URL](https://github.com/hazem-ta/nano-url)** | Full-stack URL shortener with JWT authentication, click tracking, and a React dashboard. | `React` `Node.js` `Express` `JWT` `MongoDB` |
